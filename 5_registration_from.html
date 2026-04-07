@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICET Registration Form</title>
+</head>
+
+<body>
+
+<form>
+    <table align="center" cellpadding="10">
+        <caption><h2>ICET Exam Registration Form</h2></caption>
+
+        <tr>
+            <td><label>Hall Ticket No:</label></td>
+            <td><input type="text" name="hallticket" placeholder="Enter Hall Ticket No" required></td>
+        </tr>
+
+        <tr>
+            <td><label>Candidate Name:</label></td>
+            <td><input type="text" name="name" placeholder="Enter Full Name" required></td>
+        </tr>
+
+        <tr>
+            <td><label>Date of Birth:</label></td>
+            <td><input type="date" name="dob" required></td>
+        </tr>
+
+        <tr>
+            <td><label>Mobile Number:</label></td>
+            <td><input type="tel" name="mobile" pattern="[0-9]{10}" placeholder="10-digit number" required></td>
+        </tr>
+
+        <tr>
+            <td><label>Mobile Owner:</label></td>
+            <td>
+                <input type="radio" name="owner" value="self" required> Self
+                <input type="radio" name="owner" value="parents"> Parents
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>Email ID:</label></td>
+            <td><input type="email" name="email" placeholder="Enter Email" required></td>
+        </tr>
+
+        <tr>
+            <td><label>Gender:</label></td>
+            <td>
+                <input type="radio" name="gender" value="male" required> Male
+                <input type="radio" name="gender" value="female"> Female
+                <input type="radio" name="gender" value="other"> Other
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>Course:</label></td>
+            <td>
+                <select name="course" required>
+                    <option value="">--Select Course--</option>
+                    <option value="BCA">BCA</option>
+                    <option value="MCA">MCA</option>
+                    <option value="BTECH">B.Tech</option>
+                    <option value="BA">B.A</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>Address:</label></td>
+            <td>
+                <textarea name="address" rows="3" cols="20" placeholder="Enter Address" required></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>Password:</label></td>
+            <td><input type="password" name="password" required></td>
+        </tr>
+
+        <tr>
+            <td><label>Confirm Password:</label></td>
+            <td><input type="password" name="confirm_password" required></td>
+        </tr>
+
+        <tr>
+            <td></td>
+            <td>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </td>
+        </tr>
+
+    </table>
+</form>
+
+</body>
+</html>
